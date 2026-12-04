@@ -117,4 +117,4 @@ Currently focused on roles involving:
 
 - **Portfolio (canonical):** https://eminencebit.dev  
 - **GitHub:** https://github.com/Eminence-bit  
-- **LinkedIn:** https://www.linkedin.com/in/prajyoth-gandam-0b9a50323/
+- **LinkedIn:** https://www.linkedin.com/in/prajyoth-gandam-86005a395/
