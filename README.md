@@ -9,20 +9,14 @@ My work focuses on translating research-inspired ML ideas into practical pipelin
 
 ## 🔬 Selected Work
 
-### 🧠 Adaptive Knowledge-Guided Correction (AKGC)
-**Focus:** Algorithmic ML · Model robustness · Research-driven systems  
+### ⚡ Realtime Incident Hub
+**Focus:** Node.js backend · Real-time updates · Role-based access
 
-**Why this exists:**  
-Modern LLMs hallucinate in ways that are not easily addressed by fine-tuning alone. AKGC explores a knowledge-guided, feedback-driven correction pipeline to detect and mitigate hallucinations at inference time.
+A local demo for reporting and tracking incidents. A responder can create an incident and a viewer can see it appear without refreshing. The repository includes a fresh SQLite setup and steps to reproduce the two-session demo.
 
-**What it demonstrates:**  
-- Translating theoretical ML concepts into deployable systems  
-- Designing evaluation strategies for non-trivial failure modes  
-- Balancing accuracy, latency, and system complexity  
+**Stack:** TypeScript, Express, Socket.IO, React, and Prisma
 
-**Skills signaled:** Python, ML theory, model evaluation, algorithmic reasoning, system design  
-
-🔗 Repo: <https://github.com/Eminence-bit/Adaptive-Knowledge-Guided-Correction_>
+🔗 Repo: https://github.com/Eminence-bit/realtime-incident-hub
 
 ---
 
